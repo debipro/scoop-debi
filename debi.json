@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/debipro/cli/releases/download/v0.2.0/debi_0.2.0_windows_x86_64.zip",
+            "url": "https://github.com/debipro/cli/releases/download/v0.3.0/debi_0.3.0_windows_x86_64.zip",
             "bin": [
                 "debi.exe"
             ],
-            "hash": "1f36426879a81ebd78a26649efa266e83ebed1a4804394de3ac28429e15a799f"
+            "hash": "bae64d9ab700ec8864b1ef75b667fc0c858ae1929c3ec0a28a5d0c2d96947fa5"
         },
         "arm64": {
-            "url": "https://github.com/debipro/cli/releases/download/v0.2.0/debi_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/debipro/cli/releases/download/v0.3.0/debi_0.3.0_windows_arm64.zip",
             "bin": [
                 "debi.exe"
             ],
-            "hash": "d63b47bff214801daf34ffa34910eea073183f61db817bf5f1fcfb3591690fe8"
+            "hash": "becfa3cb77510c7e41da4752ce8b71a7306044b7248f40ea8a33541a4e4ae9f2"
         }
     },
     "homepage": "https://debi.pro",
